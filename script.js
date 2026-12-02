@@ -10,7 +10,7 @@ const produtos = [
     {
         nome: 'Chapéu de Palha',
         descricao: 'Chapéu de Palha oficial do Luffy',
-        preco: 'R$ 50,90',
+        preco: 'R$ 80,90',
         imagem: 'assets.img/Chapéu de palha.jpg',
         link: './login/login.html'
     }
